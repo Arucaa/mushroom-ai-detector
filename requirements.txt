@@ -1,0 +1,5 @@
+flask
+inference-sdk
+pillow
+python-dotenv
+gunicorn
